@@ -1,0 +1,2 @@
+# School_dropout_tracking-and_followup_system_vidya
+about student tracking system
